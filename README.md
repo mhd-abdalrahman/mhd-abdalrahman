@@ -1,11 +1,6 @@
 ## Hi there 👋
 
-
-# Hi, I'm Mohammad 👋
-
-## IT Security Developer Student
-
-I'm an IT Security Developer student at EC Utbildning in Sweden with a background in Network Technology from Movant.
+I'm Mohammad, an IT Security Developer student at EC Utbildning in Sweden with a background in Network Technology from Movant.
 
 I enjoy designing and building hands-on cybersecurity labs while documenting practical projects in network security, Linux, Active Directory, Proxmox, virtualization, firewalls, SIEM, and cloud technologies.
 
